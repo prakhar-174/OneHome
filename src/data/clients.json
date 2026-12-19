@@ -1,0 +1,93 @@
+[
+  {
+    "id": "cli-001",
+    "name": "Northstar Freight",
+    "tier": "enterprise",
+    "accountOwner": "Maya Lin",
+    "status": "at-risk",
+    "lastContact": {
+      "date": "2026-12-09",
+      "channel": "slack",
+      "by": "client",
+      "summary": "Flagged missed milestone on dispatch portal and requested recovery timeline."
+    }
+  },
+  {
+    "id": "cli-002",
+    "name": "Alder Health Systems",
+    "tier": "enterprise",
+    "accountOwner": "Devon Patel",
+    "status": "active",
+    "lastContact": {
+      "date": "2026-12-17",
+      "channel": "call",
+      "by": "us",
+      "summary": "Walked through Q1 rollout plan and confirmed SSO cutover window."
+    }
+  },
+  {
+    "id": "cli-003",
+    "name": "Kestrel Robotics",
+    "tier": "growth",
+    "accountOwner": "Sora Takahashi",
+    "status": "active",
+    "lastContact": {
+      "date": "2026-12-01",
+      "channel": "email",
+      "by": "us",
+      "summary": "Sent hardware telemetry specs and asked for staging API credentials."
+    }
+  },
+  {
+    "id": "cli-004",
+    "name": "Bramwell Retail",
+    "tier": "growth",
+    "accountOwner": "Hannah Brooks",
+    "status": "at-risk",
+    "lastContact": {
+      "date": "2026-12-14",
+      "channel": "call",
+      "by": "us",
+      "summary": "Reviewed budget freeze concerns ahead of annual renewal."
+    }
+  },
+  {
+    "id": "cli-005",
+    "name": "Harborlight Media",
+    "tier": "starter",
+    "accountOwner": "Lucas Meyer",
+    "status": "dormant",
+    "lastContact": {
+      "date": "2026-11-12",
+      "channel": "email",
+      "by": "us",
+      "summary": "Shared post-launch wrap-up and asked about Q1 retainer interest."
+    }
+  },
+  {
+    "id": "cli-006",
+    "name": "Meridian Bio",
+    "tier": "enterprise",
+    "accountOwner": "Maya Lin",
+    "status": "active",
+    "lastContact": {
+      "date": "2026-12-18",
+      "channel": "slack",
+      "by": "us",
+      "summary": "Confirmed phase two kickoff agenda and shared updated sprint notes."
+    }
+  },
+  {
+    "id": "cli-007",
+    "name": "Cedar & Loom",
+    "tier": "starter",
+    "accountOwner": "Devon Patel",
+    "status": "dormant",
+    "lastContact": {
+      "date": "2026-12-04",
+      "channel": "email",
+      "by": "client",
+      "summary": "Asked about reactivating their storefront redesign project for January."
+    }
+  }
+]

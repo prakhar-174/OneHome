@@ -1,0 +1,146 @@
+[
+  {
+    "id": "hir-001",
+    "clientId": "cli-001",
+    "role": "Senior Backend Engineer",
+    "stage": "offer",
+    "candidateName": "Rachel Kim",
+    "daysInStage": 8,
+    "urgent": true
+  },
+  {
+    "id": "hir-002",
+    "clientId": "cli-001",
+    "role": "Staff QA Automation Engineer",
+    "stage": "interviewing",
+    "candidateName": "Mateo Alvarez",
+    "daysInStage": 9,
+    "urgent": true
+  },
+  {
+    "id": "hir-003",
+    "clientId": "cli-001",
+    "role": "Logistics Product Designer",
+    "stage": "sourcing",
+    "candidateName": null,
+    "daysInStage": 16,
+    "urgent": true
+  },
+  {
+    "id": "hir-004",
+    "clientId": "cli-002",
+    "role": "Security Solutions Architect",
+    "stage": "offer",
+    "candidateName": "Daniel Okafor",
+    "daysInStage": 4,
+    "urgent": false
+  },
+  {
+    "id": "hir-005",
+    "clientId": "cli-002",
+    "role": "Frontend React Engineer",
+    "stage": "interviewing",
+    "candidateName": "Ananya Iyer",
+    "daysInStage": 6,
+    "urgent": false
+  },
+  {
+    "id": "hir-006",
+    "clientId": "cli-002",
+    "role": "HIPAA Compliance Analyst",
+    "stage": "closed",
+    "candidateName": "Greg Foster",
+    "daysInStage": 12,
+    "urgent": false
+  },
+  {
+    "id": "hir-007",
+    "clientId": "cli-003",
+    "role": "Embedded Systems Engineer",
+    "stage": "sourcing",
+    "candidateName": null,
+    "daysInStage": 12,
+    "urgent": false
+  },
+  {
+    "id": "hir-008",
+    "clientId": "cli-003",
+    "role": "Data Pipeline Engineer",
+    "stage": "interviewing",
+    "candidateName": "Liam Walsh",
+    "daysInStage": 3,
+    "urgent": false
+  },
+  {
+    "id": "hir-009",
+    "clientId": "cli-004",
+    "role": "E-commerce Delivery Lead",
+    "stage": "interviewing",
+    "candidateName": "Sofia Rossi",
+    "daysInStage": 11,
+    "urgent": true
+  },
+  {
+    "id": "hir-010",
+    "clientId": "cli-004",
+    "role": "Retail Analytics Engineer",
+    "stage": "sourcing",
+    "candidateName": "Omar Haddad",
+    "daysInStage": 19,
+    "urgent": false
+  },
+  {
+    "id": "hir-011",
+    "clientId": "cli-005",
+    "role": "CMS Migration Contractor",
+    "stage": "closed",
+    "candidateName": "Tess Morgan",
+    "daysInStage": 25,
+    "urgent": false
+  },
+  {
+    "id": "hir-012",
+    "clientId": "cli-005",
+    "role": "Editorial UX Researcher",
+    "stage": "sourcing",
+    "candidateName": null,
+    "daysInStage": 6,
+    "urgent": false
+  },
+  {
+    "id": "hir-013",
+    "clientId": "cli-006",
+    "role": "Bioinformatics Engineer",
+    "stage": "closed",
+    "candidateName": "Wei Zhang",
+    "daysInStage": 10,
+    "urgent": false
+  },
+  {
+    "id": "hir-014",
+    "clientId": "cli-006",
+    "role": "Clinical Data PM",
+    "stage": "interviewing",
+    "candidateName": "Grace Park",
+    "daysInStage": 2,
+    "urgent": false
+  },
+  {
+    "id": "hir-015",
+    "clientId": "cli-007",
+    "role": "Shopify Theme Developer",
+    "stage": "sourcing",
+    "candidateName": "Benji Cole",
+    "daysInStage": 14,
+    "urgent": true
+  },
+  {
+    "id": "hir-016",
+    "clientId": "cli-007",
+    "role": "Accessibility Specialist",
+    "stage": "closed",
+    "candidateName": "Mina Cho",
+    "daysInStage": 31,
+    "urgent": false
+  }
+]

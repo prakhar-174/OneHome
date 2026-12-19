@@ -1,0 +1,187 @@
+[
+  {
+    "id": "prj-001",
+    "clientId": "cli-001",
+    "name": "Dispatch Portal v2",
+    "status": "blocked",
+    "owner": "Priya Nair",
+    "dueDate": "2026-12-12",
+    "statusSince": "2026-12-06",
+    "progressPct": 62,
+    "blockedReason": "Internal webhook queue deadlocks under load tests"
+  },
+  {
+    "id": "prj-002",
+    "clientId": "cli-001",
+    "name": "Carrier Billing Sync",
+    "status": "at-risk",
+    "owner": "Jonas Berg",
+    "dueDate": "2026-12-22",
+    "statusSince": "2026-12-10",
+    "progressPct": 45
+  },
+  {
+    "id": "prj-003",
+    "clientId": "cli-001",
+    "name": "Fleet KPI Dashboard",
+    "status": "blocked",
+    "owner": "Priya Nair",
+    "dueDate": "2026-12-28",
+    "statusSince": "2026-12-08",
+    "progressPct": 70,
+    "blockedReason": "Waiting on client approval for fuel surcharge definitions"
+  },
+  {
+    "id": "prj-004",
+    "clientId": "cli-002",
+    "name": "Patient Intake SSO",
+    "status": "blocked",
+    "owner": "Elena Ortiz",
+    "dueDate": "2026-12-24",
+    "statusSince": "2026-12-11",
+    "progressPct": 78,
+    "blockedReason": "Pending IdP metadata rotation by internal infra team"
+  },
+  {
+    "id": "prj-005",
+    "clientId": "cli-002",
+    "name": "Clinic Scheduling Refresh",
+    "status": "on-track",
+    "owner": "Samir Rao",
+    "dueDate": "2026-12-21",
+    "statusSince": "2026-11-18",
+    "progressPct": 92
+  },
+  {
+    "id": "prj-006",
+    "clientId": "cli-002",
+    "name": "Audit Log Export",
+    "status": "done",
+    "owner": "Elena Ortiz",
+    "dueDate": "2026-11-30",
+    "statusSince": "2026-11-28",
+    "progressPct": 100
+  },
+  {
+    "id": "prj-007",
+    "clientId": "cli-003",
+    "name": "Telemetry Ingestion API",
+    "status": "blocked",
+    "owner": "Kai Sato",
+    "dueDate": "2026-12-29",
+    "statusSince": "2026-12-02",
+    "progressPct": 54,
+    "blockedReason": "Waiting on client credentials and staging VPN access"
+  },
+  {
+    "id": "prj-008",
+    "clientId": "cli-003",
+    "name": "Firmware Rollout Console",
+    "status": "on-track",
+    "owner": "Kai Sato",
+    "dueDate": "2027-01-18",
+    "statusSince": "2026-11-20",
+    "progressPct": 60
+  },
+  {
+    "id": "prj-009",
+    "clientId": "cli-004",
+    "name": "Loyalty Checkout Widget",
+    "status": "at-risk",
+    "owner": "Nora Klein",
+    "dueDate": "2026-12-17",
+    "statusSince": "2026-12-07",
+    "progressPct": 68
+  },
+  {
+    "id": "prj-010",
+    "clientId": "cli-004",
+    "name": "Inventory Feed Cleanup",
+    "status": "on-track",
+    "owner": "Tomás Silva",
+    "dueDate": "2026-12-16",
+    "statusSince": "2026-11-25",
+    "progressPct": 95
+  },
+  {
+    "id": "prj-011",
+    "clientId": "cli-004",
+    "name": "POS Returns Integration",
+    "status": "done",
+    "owner": "Nora Klein",
+    "dueDate": "2026-11-20",
+    "statusSince": "2026-11-19",
+    "progressPct": 100
+  },
+  {
+    "id": "prj-012",
+    "clientId": "cli-005",
+    "name": "Newsletter Archive Migration",
+    "status": "done",
+    "owner": "Claire Bennett",
+    "dueDate": "2026-11-10",
+    "statusSince": "2026-11-09",
+    "progressPct": 100
+  },
+  {
+    "id": "prj-013",
+    "clientId": "cli-005",
+    "name": "Sponsor Portal Discovery",
+    "status": "blocked",
+    "owner": "Claire Bennett",
+    "dueDate": "2027-01-12",
+    "statusSince": "2026-11-22",
+    "progressPct": 25,
+    "blockedReason": "Waiting on client brand assets and sitemap sign-off"
+  },
+  {
+    "id": "prj-014",
+    "clientId": "cli-006",
+    "name": "Lab Results Warehouse",
+    "status": "on-track",
+    "owner": "Samir Rao",
+    "dueDate": "2027-01-22",
+    "statusSince": "2026-11-14",
+    "progressPct": 72
+  },
+  {
+    "id": "prj-015",
+    "clientId": "cli-006",
+    "name": "Protocol PDF Generator",
+    "status": "done",
+    "owner": "Jonas Berg",
+    "dueDate": "2026-12-05",
+    "statusSince": "2026-12-04",
+    "progressPct": 100
+  },
+  {
+    "id": "prj-016",
+    "clientId": "cli-006",
+    "name": "Trial Cohort Filters",
+    "status": "on-track",
+    "owner": "Samir Rao",
+    "dueDate": "2027-02-05",
+    "statusSince": "2026-12-01",
+    "progressPct": 40
+  },
+  {
+    "id": "prj-017",
+    "clientId": "cli-007",
+    "name": "Storefront Accessibility Audit",
+    "status": "done",
+    "owner": "Tomás Silva",
+    "dueDate": "2026-10-28",
+    "statusSince": "2026-10-27",
+    "progressPct": 100
+  },
+  {
+    "id": "prj-018",
+    "clientId": "cli-007",
+    "name": "Catalog Search Tuning",
+    "status": "at-risk",
+    "owner": "Claire Bennett",
+    "dueDate": "2026-12-27",
+    "statusSince": "2026-12-13",
+    "progressPct": 50
+  }
+]

@@ -1,0 +1,162 @@
+[
+  {
+    "id": "sal-001",
+    "clientId": "cli-001",
+    "name": "Annual Dispatch Platform Renewal",
+    "stage": "negotiation",
+    "value": 145000,
+    "closeDate": "2026-12-23",
+    "daysInStage": 13,
+    "owner": "Maya Lin"
+  },
+  {
+    "id": "sal-002",
+    "clientId": "cli-001",
+    "name": "Cold-Chain Alerts Add-on",
+    "stage": "proposal",
+    "value": 38000,
+    "closeDate": "2027-01-10",
+    "daysInStage": 16,
+    "owner": "Jordan Hayes"
+  },
+  {
+    "id": "sal-003",
+    "clientId": "cli-002",
+    "name": "Multi-Region EHR Connector",
+    "stage": "proposal",
+    "value": 92000,
+    "closeDate": "2026-12-30",
+    "daysInStage": 8,
+    "owner": "Devon Patel"
+  },
+  {
+    "id": "sal-004",
+    "clientId": "cli-002",
+    "name": "Telehealth Intake Phase 2",
+    "stage": "won",
+    "value": 64000,
+    "closeDate": "2026-11-28",
+    "daysInStage": 21,
+    "owner": "Devon Patel"
+  },
+  {
+    "id": "sal-005",
+    "clientId": "cli-002",
+    "name": "On-Call Mobile Companion",
+    "stage": "prospecting",
+    "value": 45000,
+    "closeDate": "2027-02-14",
+    "daysInStage": 11,
+    "owner": "Jordan Hayes"
+  },
+  {
+    "id": "sal-006",
+    "clientId": "cli-003",
+    "name": "Fleet Diagnostics Dashboard",
+    "stage": "proposal",
+    "value": 54000,
+    "closeDate": "2027-01-08",
+    "daysInStage": 5,
+    "owner": "Sora Takahashi"
+  },
+  {
+    "id": "sal-007",
+    "clientId": "cli-003",
+    "name": "Edge OTA Automation",
+    "stage": "prospecting",
+    "value": 71000,
+    "closeDate": "2027-01-29",
+    "daysInStage": 15,
+    "owner": "Sora Takahashi"
+  },
+  {
+    "id": "sal-008",
+    "clientId": "cli-004",
+    "name": "FY27 Commerce Retainer",
+    "stage": "negotiation",
+    "value": 110000,
+    "closeDate": "2026-12-15",
+    "daysInStage": 11,
+    "owner": "Hannah Brooks"
+  },
+  {
+    "id": "sal-009",
+    "clientId": "cli-004",
+    "name": "In-Store Kiosk Pilot",
+    "stage": "lost",
+    "value": 60000,
+    "closeDate": "2026-12-02",
+    "daysInStage": 17,
+    "owner": "Hannah Brooks"
+  },
+  {
+    "id": "sal-010",
+    "clientId": "cli-005",
+    "name": "Subscriber Paywall Rebuild",
+    "stage": "lost",
+    "value": 28000,
+    "closeDate": "2026-11-18",
+    "daysInStage": 31,
+    "owner": "Lucas Meyer"
+  },
+  {
+    "id": "sal-011",
+    "clientId": "cli-005",
+    "name": "Q2 Podcast Sponsorship Hub",
+    "stage": "prospecting",
+    "value": 22000,
+    "closeDate": "2027-02-20",
+    "daysInStage": 4,
+    "owner": "Lucas Meyer"
+  },
+  {
+    "id": "sal-012",
+    "clientId": "cli-006",
+    "name": "Lab Data Platform Expansion",
+    "stage": "won",
+    "value": 180000,
+    "closeDate": "2026-12-04",
+    "daysInStage": 15,
+    "owner": "Maya Lin"
+  },
+  {
+    "id": "sal-013",
+    "clientId": "cli-006",
+    "name": "EU Regulatory Reporting Module",
+    "stage": "prospecting",
+    "value": 85000,
+    "closeDate": "2027-03-01",
+    "daysInStage": 6,
+    "owner": "Maya Lin"
+  },
+  {
+    "id": "sal-014",
+    "clientId": "cli-007",
+    "name": "Storefront Redesign Reactivation",
+    "stage": "negotiation",
+    "value": 34000,
+    "closeDate": "2026-12-31",
+    "daysInStage": 6,
+    "owner": "Devon Patel"
+  },
+  {
+    "id": "sal-015",
+    "clientId": "cli-007",
+    "name": "Headless CMS Add-on",
+    "stage": "proposal",
+    "value": 19500,
+    "closeDate": "2027-01-20",
+    "daysInStage": 2,
+    "owner": "Jordan Hayes"
+  },
+  {
+    "id": "sal-016",
+    "clientId": "cli-001",
+    "name": "Driver Onboarding Portal",
+    "stage": "won",
+    "value": 48000,
+    "closeDate": "2026-11-05",
+    "daysInStage": 44,
+    "owner": "Maya Lin"
+  }
+]
